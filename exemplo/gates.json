@@ -1,0 +1,39 @@
+{
+  "gates": [
+    {
+      "name": "North Gate",
+      "per_min": 420,
+      "crowd": 18000,
+      "open_min": 90,
+      "mode": "metro"
+    },
+    {
+      "name": "South Gate",
+      "per_min": 300,
+      "crowd": 12600,
+      "open_min": 90,
+      "mode": "bus"
+    },
+    {
+      "name": "East Gate",
+      "per_min": 180,
+      "crowd": 7200,
+      "open_min": 60,
+      "mode": "walk"
+    },
+    {
+      "name": "West Gate",
+      "per_min": 240,
+      "crowd": 8400,
+      "open_min": 75,
+      "mode": "tram"
+    },
+    {
+      "name": "VIP Gate",
+      "per_min": 90,
+      "crowd": 2700,
+      "open_min": 45,
+      "mode": "taxi"
+    }
+  ]
+}
