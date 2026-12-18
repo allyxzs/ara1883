@@ -1,0 +1,8 @@
+[package]
+name = "ara1883"
+version = "1.0.0"
+edition = "2021"
+description = "Event Transport Planner: stadium and festival transport surge planner. Trilingual EN/PT/ES, zero dependencies."
+license = "MIT"
+
+[dependencies]
